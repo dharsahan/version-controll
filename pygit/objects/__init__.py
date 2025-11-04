@@ -1,0 +1,1 @@
+"""Object types for PyGit."""
