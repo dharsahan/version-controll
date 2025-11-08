@@ -141,9 +141,6 @@ pygit/
     └── hash.py           # SHA-1 utilities
 ```
 
-## License
-
-MIT License - Educational purposes
 
 ## Contributing
 
